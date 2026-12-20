@@ -1,0 +1,22 @@
+# ROS 2
+build/
+install/
+log/
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Recorded data
+*.db3
+*.mcap
+*.bag
+*.pcap
+
+# RViz
+rviz/
+*.rviz

@@ -1,0 +1,15 @@
+mid360_node:
+  ros__parameters:
+
+    # Network configuration
+    host_ip: "192.168.123.66"    # 本机网卡 IP
+    lidar_ip: "192.168.123.20"   # 雷达 IP
+    imu_port: 56401              # 本机 IMU 接收端口
+    cloud_port: 56301            # 本机点云接收端口
+
+    # Point cloud configuration
+    publish_hz: 10.0             # 点云发布频率，单位 Hz
+
+    # Coordinate frames
+    imu_frame_id: "mid360_imu"   # IMU 坐标系名称
+    cloud_frame_id: "mid360_link" # 点云坐标系名称
